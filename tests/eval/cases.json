@@ -1,0 +1,5 @@
+[
+  {"id": "opentrack-12", "pr_url": "https://github.com/you/OpenTrack/pull/12",
+   "expected": [{"path": "src/Dao.java", "line": 42, "issue": "SQL string concatenation"}]},
+  {"id": "clean-01", "pr_url": "https://github.com/you/repo/pull/3", "expected": []}
+]
